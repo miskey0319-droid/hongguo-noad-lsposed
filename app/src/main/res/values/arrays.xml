@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LSPosed 作用域：安装后自动勾选这两个目标 -->
+    <string-array name="xposed_scope">
+        <item>com.phoenix.read</item>
+        <item>com.kylin.read</item>
+    </string-array>
+</resources>
